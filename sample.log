@@ -1,0 +1,22 @@
+2024-01-15 10:30:15 INFO Application started successfully
+2024-01-15 10:30:20 ERROR Database connection failed: timeout
+2024-01-15 10:30:25 WARNING Low disk space: only 5GB left
+2024-01-15 10:30:30 INFO User admin logged in
+2024-01-15 10:30:35 ERROR Failed to load configuration file
+2024-01-15 10:31:00 INFO Processing request #1234
+2024-01-15 10:31:15 ERROR Payment gateway error: invalid response
+2024-01-15 10:31:30 WARNING High memory usage: 85%
+2024-01-15 10:31:45 INFO Request completed successfully
+2024-01-15 10:32:00 ERROR Cache service unavailable
+2024-01-16 09:15:00 INFO System backup started
+2024-01-16 09:15:30 ERROR Backup failed: insufficient space
+2024-01-16 09:16:00 WARNING Retry attempt 1 of 3
+2024-01-16 09:16:30 INFO Backup completed successfully
+2024-01-16 09:17:00 INFO Health check passed
+2024-01-16 09:17:30 ERROR API rate limit exceeded
+2024-01-16 09:18:00 WARNING Response time high: 2.5s
+2024-01-16 09:18:30 INFO User logout
+2024-01-17 14:00:00 INFO Daily summary generated
+2024-01-17 14:00:15 ERROR Disk write failed
+2024-01-17 14:00:30 WARNING Connection pool exhausted
+2024-01-17 14:00:45 INFO System ready
